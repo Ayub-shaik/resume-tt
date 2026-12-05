@@ -18,3 +18,8 @@ public/downloads/*.bak-*
 
 # internal project handbook (names infrastructure; never commit)
 docs/handbook/
+
+# standard ignores (added 2026-12-05)
+.env.*
+!.env.example
+*.log
