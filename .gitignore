@@ -12,7 +12,7 @@ public/downloads/*.apk
 
 # Android local caches
 android/.kotlin/
-graft/
+/graft/
 public/downloads/*.bak-*
 .next-new/
 
