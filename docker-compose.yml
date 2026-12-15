@@ -2,7 +2,7 @@ services:
   resume:
     build: .
     ports:
-      - "3060:3060"
+      - "127.0.0.1:3060:3060"
     environment:
       - NODE_ENV=production
       - AUTH_SECRET=${AUTH_SECRET:?AUTH_SECRET is required}

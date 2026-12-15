@@ -24,6 +24,10 @@ COPY --from=builder /app/.next ./.next
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/src ./src
 COPY --from=builder /app/next.config.ts ./
-RUN mkdir -p /app/data
+RUN mkdir -p /app/data \
+  && groupadd --system --gid 1001 nodejs \
+  && useradd --system --uid 1001 --gid nodejs nextjs \
+  && chown -R nextjs:nodejs /app
+USER nextjs
 EXPOSE 3060
 CMD ["npm", "run", "start"]
